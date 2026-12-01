@@ -24,10 +24,15 @@ A collection of LeetCode questions to ace the coding interview!
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/SarayuYalagandula/LeetCode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/SarayuYalagandula/LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3783-mirror-distance-of-an-integer](https://github.com/SarayuYalagandula/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
+| [3945-digit-frequency-score](https://github.com/SarayuYalagandula/LeetCode/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SarayuYalagandula/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3498-reverse-degree-of-a-string](https://github.com/SarayuYalagandula/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/SarayuYalagandula/LeetCode/tree/master/3838-weighted-word-mapping) |
+## Hash Table
+|  |
+| ------- |
+| [3945-digit-frequency-score](https://github.com/SarayuYalagandula/LeetCode/tree/master/3945-digit-frequency-score) |
 <!---LeetCode Topics End-->
