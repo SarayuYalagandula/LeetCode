@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1108-defanging-an-ip-address](https://github.com/SarayuYalagandula/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SarayuYalagandula/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3110-score-of-a-string](https://github.com/SarayuYalagandula/LeetCode/tree/master/3110-score-of-a-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/SarayuYalagandula/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/SarayuYalagandula/LeetCode/tree/master/3838-weighted-word-mapping) |
 ## Array
 |  |
@@ -27,5 +28,6 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SarayuYalagandula/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3498-reverse-degree-of-a-string](https://github.com/SarayuYalagandula/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/SarayuYalagandula/LeetCode/tree/master/3838-weighted-word-mapping) |
 <!---LeetCode Topics End-->
