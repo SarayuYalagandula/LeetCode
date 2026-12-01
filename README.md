@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/SarayuYalagandula/LeetCode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/SarayuYalagandula/LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3783-mirror-distance-of-an-integer](https://github.com/SarayuYalagandula/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 ## Simulation
