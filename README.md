@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SarayuYalagandula/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [2396-strictly-palindromic-number](https://github.com/SarayuYalagandula/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [2469-convert-the-temperature](https://github.com/SarayuYalagandula/LeetCode/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/SarayuYalagandula/LeetCode/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/SarayuYalagandula/LeetCode/tree/master/2769-find-the-maximum-achievable-number) |
@@ -38,4 +39,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3945-digit-frequency-score](https://github.com/SarayuYalagandula/LeetCode/tree/master/3945-digit-frequency-score) |
+## Two Pointers
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/SarayuYalagandula/LeetCode/tree/master/2396-strictly-palindromic-number) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/SarayuYalagandula/LeetCode/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
