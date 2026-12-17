@@ -3,7 +3,7 @@ int minElement(int* nums, int numsSize) {
     for(i=0;i<numsSize;i++){
         while(nums[i]>0){
             res=nums[i]%10;
-            sum=sum+res;
+            sum+=res;
             nums[i]/=10;
         }     
         nums[i]=sum;
