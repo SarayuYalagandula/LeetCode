@@ -7,6 +7,6 @@ int* getConcatenation(int* nums, int numsSize, int* returnSize) {
         res[i]=nums[i];
         res[numsSize+i]=nums[i];
     }
-    *returnSize=numsSize*2;
+    *returnSize=numsSize+numsSize;
     return res;
 }
